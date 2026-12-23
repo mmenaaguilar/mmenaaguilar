@@ -2,33 +2,44 @@
 
 <p>
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;Systems+Engineer+at+UNJBG" />
+    <img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;Custom+web+management+systems" alt="Full Stack Developer" />
   </a>
 </p>
 
 <p align="center">
-  <a href="mailto:usuariommena@gmail.com?subject=Contacto%20Desde%20GitHub&body=Hola%20Manuel," target="_blank">
+  <a href="mailto:usuariommena@gmail.com?subject=Contact%20from%20GitHub&body=Hi%20Manuel," target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://www.linkedin.com/in/manuel-eduardo-mena-aguilar-90a3b7428/" target="_blank">
+  <a href="https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="https://tu-portafolio.com" target="_blank">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white">
+  <a href="https://mmena.vercel.app/en/" target="_blank">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white">
   </a>
-</p>
-
-<p>
-  Estudiante de Ingeniería en Informática y Sistemas en la UNJBG - Perú y Full Stack Developer. Apasionado en el desarrollo de aplicaciones, cloud y soluciones con IA.
 </p>
 
 ## About Me
 
-🔹 Actualmente estudiante de Ingeniería en Informática y Sistemas en la UNJBG - Perú  
-🔹 Apasionado por el desarrollo Full Stack, cloud y la IA aplicada.    
-🔹 Siempre explorando nuevas tecnologías, automatización de procesos y mejores prácticas de ingeniería de software.
+Full Stack Developer trained in Computer and Systems Engineering at Jorge Basadre Grohmann National University. More than a year of experience creating custom web management systems, from analysis to implementation. I work with Angular, TypeScript, NestJS, Laravel, PHP, Python, .NET and SQL Server. I have helped modernise highly complex management systems, centralising information on unified platforms and optimising key processes. I want to keep learning and grow in a team that builds quality technology solutions.
 
-### 💻 Developer Language 
+## Experience
+
+- **Full Stack Developer** · Nibedula TECH E.I.R.L. · Jun 2026 – Sep 2026  
+  Migration of a payroll, attendance and staff-ranking system.
+- **Analyst & Full Stack Developer** · Nibedula TECH E.I.R.L. · Dec 2025 – May 2026  
+  Academic management system: interfaces and backend services across all modules.
+- **Analyst & Full Stack Developer** · Desarrollo 21 E.I.R.L. · Aug 2025 – Mar 2026  
+  Revenue and tax management system, from functional analysis to technical documentation.
+
+## Featured Project
+
+**[Trajectory-tracking robotic arm](https://github.com/mmenaaguilar/sys-trajectory-tracker-robot)**: a 4-servo arm programmed from the web, using a 3D digital twin that validates each path before it moves.
+
+More projects in my [portfolio](https://mmena.vercel.app/en/projects).
+
+## Tech Stack
+
+### 💻 Languages
 <p align="left">
   <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white">
@@ -47,8 +58,9 @@
   <img alt="NodeJS" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
 </p>
 
-### 🛢️ Data Base y DevOps
+### 🛢️ Databases & DevOps
 <p align="left">
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white">
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
@@ -61,16 +73,8 @@
   <img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white">
 </p>
 
-### 🛠️ Herramientas, IDEs e IA
+### 🛠️ Tools, IDEs & AI
 <p align="left">
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
   <img alt="OpenCode AI" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
 </p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
-
----
