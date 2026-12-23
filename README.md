@@ -7,24 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="mailto:usuariommena@gmail.com?subject=Contact%20from%20GitHub&body=Hi%20Manuel," target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://mmena.vercel.app/en/" target="_blank">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mmena.vercel.app-149DDD?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
+  <a href="mailto:usuariommena@gmail.com?subject=Contact%20from%20GitHub&body=Hi%20Manuel,"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0yLjggOS44aDQuNFYyMUgyLjh6TTkuOCA5LjhIMTR2MS42Yy43LTEuMSAyLTEuOSAzLjctMS45IDMuMyAwIDQuMyAyLjEgNC4zIDUuM1YyMWgtNC40di01LjZjMC0xLjQtLjMtMi41LTEuNy0yLjVzLTEuOCAxLjEtMS44IDIuNVYyMUg5Ljh6Ii8%2BPC9zdmc%2B"></a>
+  <a href="https://mmena.vercel.app/en/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white"></a>
 </p>
 
 ## About Me
 
-- 🎓 Software developer, trained in Computer and Systems Engineering at UNJBG (Tacna, Peru)
-- 💻 1+ year of full stack work: custom web management systems, from analysis to implementation
-- 🧰 Angular, NestJS, Laravel, .NET and Python, on SQL Server, PostgreSQL and MySQL
-- 🚀 Helped modernise highly complex systems, centralise their data and optimise key processes
-- 🎯 Growing in software development, AI and cloud
+- Software developer, trained in Computer and Systems Engineering at UNJBG (Tacna, Peru)
+- 1+ year of full stack work: custom web management systems, from analysis to implementation
+- Angular, NestJS, Laravel, .NET and Python, on SQL Server, PostgreSQL and MySQL
+- Helped modernise highly complex systems, centralise their data and optimise key processes
+- Growing in software development, AI and cloud
 
 ## Experience
 
@@ -82,9 +76,3 @@ More projects in my [portfolio](https://mmena.vercel.app/en/projects).
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
   <img alt="OpenCode AI" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
 </p>
-
-## Let's Connect
-
-- 🌐 Portfolio: [mmena.vercel.app](https://mmena.vercel.app/en/)
-- 💼 LinkedIn: [manuel-eduardo-mena-aguilar](https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/)
-- ✉️ Email: [usuariommena@gmail.com](mailto:usuariommena@gmail.com)
