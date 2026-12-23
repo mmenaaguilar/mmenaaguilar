@@ -20,20 +20,14 @@
 - Helped modernise highly complex systems, centralise their data and optimise key processes
 - Growing in software development, AI and cloud
 
-## Experience
+## Projects
 
-- **Full Stack Developer** · Nibedula TECH E.I.R.L. · Jun 2026 – Sep 2026  
-  Migration of a payroll, attendance and staff-ranking system.
-- **Analyst & Full Stack Developer** · Nibedula TECH E.I.R.L. · Dec 2025 – May 2026  
-  Academic management system: interfaces and backend services across all modules.
-- **Analyst & Full Stack Developer** · Desarrollo 21 E.I.R.L. · Aug 2025 – Mar 2026  
-  Revenue and tax management system, from functional analysis to technical documentation.
+- **[Trajectory-tracking robotic arm](https://github.com/mmenaaguilar/sys-trajectory-tracker-robot)**: 4-servo arm programmed from the web with a 3D digital twin. Own project.
+- **[Payroll system](https://mmena.vercel.app/en/projects?proyecto=sistema-de-planillas-municipal)**: payroll, attendance and staff ranking. Team project.
+- **[Academic management system](https://mmena.vercel.app/en/projects?proyecto=sistema-de-gestion-academica)**: academic, degree and title processes on one platform. Team project.
+- **[Revenue system](https://mmena.vercel.app/en/projects?proyecto=sistema-de-rentas-municipal)**: fees, property transfer tax and other taxes. Team project.
 
-## Featured Project
-
-**[Trajectory-tracking robotic arm](https://github.com/mmenaaguilar/sys-trajectory-tracker-robot)**: a 4-servo arm programmed from the web, using a 3D digital twin that validates each path before it moves.
-
-More projects in my [portfolio](https://mmena.vercel.app/en/projects).
+See them all in my [portfolio](https://mmena.vercel.app/en/projects).
 
 ## Tech Stack
 
