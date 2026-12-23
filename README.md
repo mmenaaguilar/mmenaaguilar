@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;Custom+web+management+systems" alt="Full Stack Developer" />
+    <img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Software+Developer;Full+Stack;Custom+web+management+systems;Exploring+AI+and+Cloud" alt="Software Developer, Full Stack" />
   </a>
 </p>
 
@@ -14,13 +14,17 @@
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://mmena.vercel.app/en/" target="_blank">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mmena.vercel.app-149DDD?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
 </p>
 
 ## About Me
 
-Full Stack Developer trained in Computer and Systems Engineering at Jorge Basadre Grohmann National University. More than a year of experience creating custom web management systems, from analysis to implementation. I work with Angular, TypeScript, NestJS, Laravel, PHP, Python, .NET and SQL Server. I have helped modernise highly complex management systems, centralising information on unified platforms and optimising key processes. I want to keep learning and grow in a team that builds quality technology solutions.
+- 🎓 Software developer, trained in Computer and Systems Engineering at UNJBG (Tacna, Peru)
+- 💻 1+ year of full stack work: custom web management systems, from analysis to implementation
+- 🧰 Angular, NestJS, Laravel, .NET and Python, on SQL Server, PostgreSQL and MySQL
+- 🚀 Helped modernise highly complex systems, centralise their data and optimise key processes
+- 🎯 Growing in software development, AI and cloud
 
 ## Experience
 
@@ -78,3 +82,9 @@ More projects in my [portfolio](https://mmena.vercel.app/en/projects).
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
   <img alt="OpenCode AI" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
 </p>
+
+## Let's Connect
+
+- 🌐 Portfolio: [mmena.vercel.app](https://mmena.vercel.app/en/)
+- 💼 LinkedIn: [manuel-eduardo-mena-aguilar](https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/)
+- ✉️ Email: [usuariommena@gmail.com](mailto:usuariommena@gmail.com)
