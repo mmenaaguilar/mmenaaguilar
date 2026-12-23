@@ -9,6 +9,7 @@
 <p align="center">
   <a href="mailto:usuariommena@gmail.com?subject=Contact%20from%20GitHub&body=Hi%20Manuel,"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/manuel-eduardo-mena-aguilar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0yLjggOS44aDQuNFYyMUgyLjh6TTkuOCA5LjhIMTR2MS42Yy43LTEuMSAyLTEuOSAzLjctMS45IDMuMyAwIDQuMyAyLjEgNC4zIDUuM1YyMWgtNC40di01LjZjMC0xLjQtLjMtMi41LTEuNy0yLjVzLTEuOCAxLjEtMS44IDIuNVYyMUg5Ljh6Ii8%2BPC9zdmc%2B"></a>
+  <a href="https://gitlab.com/3e2aDev"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"></a>
   <a href="https://mmena.vercel.app/en/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white"></a>
 </p>
 
