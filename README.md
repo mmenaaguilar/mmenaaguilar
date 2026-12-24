@@ -70,5 +70,5 @@ See them all in my [portfolio](https://mmena.vercel.app/en/projects).
 <p align="left">
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
   <img alt="OpenCode IA" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
-  <img alt="Claude Code" src="[https://shields.io](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white%20)">
+  <img alt="Claude Code" src="[https://shields.io](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white%20">
 </p>
