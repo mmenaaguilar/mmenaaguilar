@@ -69,6 +69,6 @@ See them all in my [portfolio](https://mmena.vercel.app/en/projects).
 ### 🛠️ Tools, IDEs & AI
 <p align="left">
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img alt="OpenCode Code" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
+  <img alt="OpenCode IA" src="https://img.shields.io/badge/OpenCode_AI-000000?style=for-the-badge&logo=openai&logoColor=white">
   <img alt="Claude Code" src="https://shields.io">
 </p>
